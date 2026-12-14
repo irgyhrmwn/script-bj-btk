@@ -1,9 +1,0 @@
-# Format: KEY|STATUS|CATATAN(opsional)
-# STATUS: active atau revoked
-# Baris yang diawali # diabaikan.
-35CHLZ55HF|active|
-B79J6VTHMU|active|
-D1WAF1DMCB|active|
-LYO345G697|active|
-BHZNBBTW94|active|
-HERGI123|active|
